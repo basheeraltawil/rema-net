@@ -96,7 +96,9 @@ pip install -r requirements.txt
 
 Download the datasets and place them under `/data/Datasets` (or edit `config/datasets.py`):
 - UCF101: we used the copy on [Kaggle](https://www.kaggle.com/datasets/matthewjansen/ucf101-action-recognition)
-  (original release: [UCF101](https://www.crcv.ucf.edu/data/UCF101.php)); split 1 as in `trainlist01.txt` / `testlist01.txt`;
+  (original release: [UCF101](https://www.crcv.ucf.edu/data/UCF101.php)). We use the videos in `UCF-101/` with the
+  official split 1, `trainlist01.txt` and `testlist01.txt` (from the "Train/Test Splits" archive on the original page),
+  not the `train.csv` / `val.csv` / `test.csv` split of the Kaggle copy;
 - HMDB51: [HMDB51](https://serre.lab.brown.edu/hmdb51.html);
 - HAA500 v1.1: [HAA500](https://www.cse.ust.hk/haa/).
 
