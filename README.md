@@ -94,8 +94,11 @@ pip install -r requirements.txt
 
 ## 2. Data
 
-Download [UCF101](https://www.crcv.ucf.edu/data/UCF101.php), [HMDB51](https://serre-lab.clps.brown.edu/resource/hmdb-a-large-human-motion-database/)
-and [HAA500 v1.1](https://www.cse.ust.hk/haa/) and place them under `/data/Datasets` (or edit `config/datasets.py`):
+Download the datasets and place them under `/data/Datasets` (or edit `config/datasets.py`):
+- UCF101: we used the copy on [Kaggle](https://www.kaggle.com/datasets/matthewjansen/ucf101-action-recognition)
+  (original release: [UCF101](https://www.crcv.ucf.edu/data/UCF101.php)); split 1 as in `trainlist01.txt` / `testlist01.txt`;
+- HMDB51: [HMDB51](https://serre.lab.brown.edu/hmdb51.html);
+- HAA500 v1.1: [HAA500](https://www.cse.ust.hk/haa/).
 
 | Dataset | Folder | Split files |
 |---|---|---|
