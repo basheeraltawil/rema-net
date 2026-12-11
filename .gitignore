@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+checkpoints_pretrained/
+*.pth
+*.pt
+*.ts
+*.npz
+*.npy
+runs/
+results/
+*.part

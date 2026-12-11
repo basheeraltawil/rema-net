@@ -1,0 +1,17 @@
+# versions of the training environment (Python 3.10.12); torch build used: CUDA 12.6
+torch==2.7.1
+torchvision==0.22.1
+pytorchvideo==0.1.5
+fvcore==0.1.5.post20221221
+numpy==1.26.4
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.3
+opencv-python==5.1.0
+pandas==2.3.3
+transformers==5.13.0
+Pillow==11.3.0
+tqdm==4.68.4
+PyYAML==6.0.2
+open_clip_torch==4.3.0
+ftfy==6.3.1

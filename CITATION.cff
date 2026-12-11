@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the paper.
+title: "REMA-Net: Real-Time Human Action Recognition on a Service Robot via Cross-Resolution Distillation"
+authors:
+  - family-names: "Al-Tawil"
+    given-names: "Basheer"
+    orcid: "https://orcid.org/0000-0002-5716-7587"
+  - family-names: "Jung"
+    given-names: "Magnus"
+    orcid: "https://orcid.org/0009-0006-1353-4185"
+  - family-names: "Al-Hamadi"
+    given-names: "Ayoub"
+    orcid: "https://orcid.org/0000-0002-3632-2402"
+license: Apache-2.0
+repository-code: "https://github.com/basheeraltawil/rema-net"
+url: "https://basheeraltawil.github.io/rema-net/"
