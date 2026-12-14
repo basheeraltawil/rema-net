@@ -9,6 +9,7 @@ whole model including input normalisation, so neither the training code nor PyTo
 | `rema_viewer_node.py` | window with the camera image and the three most probable actions (calibrated probabilities), model time, delay and prediction rate |
 | `run_demo.sh` | starts the action node and the viewer with one command |
 | `run_measurement.sh` | latency measurement: stand-alone benchmark and two live runs (FP16, FP32) |
+| `webcam_demo.py` | webcam window with the top-3 actions, without ROS (see the main README) |
 | `bench_student.py` | stand-alone latency benchmark (no ROS) |
 | `realsense_camera_node.py` | publishes an Intel RealSense D435 on `/head_front_camera/rgb/image_raw` (test without a robot) |
 | `video_publisher.py` | plays a video file on the camera topic (test without a camera) |

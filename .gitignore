@@ -8,4 +8,5 @@ checkpoints_pretrained/
 *.npy
 runs/
 results/
+webcam_demo_output/
 *.part

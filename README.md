@@ -180,7 +180,40 @@ frozen CLIP ViT-B/32 frame embeddings (`tools/extract_clip_feats.py`).
 **Calibration.** `tools/calibration.py` fits the softmax temperature by negative log-likelihood on the validation
 logits of a run and reports reliability bins and the expected calibration error on the test logits.
 
-## 5. Real-time use on a robot (ROS 2)
+## 5. Webcam demo on a desktop PC (no ROS)
+
+Download the models once, then start the demo from the repository folder:
+
+```bash
+bash scripts/download_checkpoints.sh ucf101   # also: hmdb51, haa500
+```
+
+```bash
+python robot/webcam_demo.py --list              # show the connected cameras
+python robot/webcam_demo.py                     # find the colour camera, UCF101 model
+python robot/webcam_demo.py --model hmdb51      # or haa500
+python robot/webcam_demo.py --source 4          # use camera 4 (or give a video file)
+python robot/webcam_demo.py --stats webcam_demo_output/stats.json   # also save the timing numbers when you quit
+```
+
+The window shows the camera image, the three most probable actions with their probabilities, the camera rate, the
+prediction rate, the model time and the delay from the newest frame to the label. The first label appears after about 3 seconds.
+
+| Key | Action |
+|---|---|
+| `q` or `Esc` | quit and print the timing summary |
+| `s` | save a screenshot in `webcam_demo_output/` |
+| `r` | start or stop a video recording in `webcam_demo_output/` |
+| `space` | clear the stored frames, useful between two actions |
+
+Camera images are saved only when you press `s` or `r`. The models know only the actions of their training dataset, so every
+other movement is also given one of these labels; below 30 % probability the first action is marked as uncertain.
+Automatic camera selection needs Linux with `v4l2-ctl` (`sudo apt install v4l-utils`); otherwise use `--source <number>`.
+
+The demo uses the GPU if there is one and otherwise runs on the CPU (`--cpu` forces this). The window needs an OpenCV with window
+support: `opencv-python`, not `opencv-python-headless`.
+
+## 6. Real-time use on a robot (ROS 2)
 
 `robot/` contains a ROS 2 node that runs the TorchScript student on a camera topic and publishes the predicted action,
 a viewer that shows the camera image with the three most probable actions, and a latency measurement script. See
