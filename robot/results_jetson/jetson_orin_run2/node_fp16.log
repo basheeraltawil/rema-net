@@ -7,3 +7,9 @@
 [INFO] [1797240567.154550689] [rema_action]: cam 30.05 fps | pred 7.5 Hz | model 34.53 ms (p90 34.7) | pre 0.89 ms/frame | frame->label 56.8 ms | GPU 71.9 MB
 [INFO] [1797240577.154713266] [rema_action]: cam 30.05 fps | pred 7.5 Hz | model 34.53 ms (p90 34.69) | pre 0.89 ms/frame | frame->label 53.8 ms | GPU 71.9 MB
 [INFO] [1797240587.154762249] [rema_action]: cam 30.05 fps | pred 7.5 Hz | model 34.53 ms (p90 34.71) | pre 0.89 ms/frame | frame->label 56.2 ms | GPU 71.9 MB
+[INFO] [1797240597.154646643] [rema_action]: cam 30.05 fps | pred 7.5 Hz | model 34.53 ms (p90 34.71) | pre 0.89 ms/frame | frame->label 53.8 ms | GPU 71.9 MB
+[INFO] [1797240607.158022426] [rema_action]: cam 30.04 fps | pred 7.5 Hz | model 34.54 ms (p90 34.71) | pre 0.89 ms/frame | frame->label 55.9 ms | GPU 71.9 MB
+[INFO] [1797240617.154699723] [rema_action]: cam 30.04 fps | pred 7.5 Hz | model 34.54 ms (p90 34.71) | pre 0.88 ms/frame | frame->label 54.3 ms | GPU 80.0 MB
+[INFO] [1797240627.154668002] [rema_action]: cam 30.04 fps | pred 7.5 Hz | model 34.54 ms (p90 34.71) | pre 0.88 ms/frame | frame->label 54.5 ms | GPU 80.0 MB
+[INFO] [1797240629.154216728] [rema_action]: stats written to /home/basheer/basheer_ws/src/rema-net/robot/results_jetson/jetson_orin_run2/live_fp16.json
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
