@@ -241,6 +241,7 @@ def main():
         good = [c for c in cams if c[2]] or [c for c in cams if c[2] is None]
         if not good:
             raise SystemExit("no colour camera found; connect one or give --source <number or video file>")
+        good.sort(key=lambda c: "RealSense" in c[1])      # a normal webcam first, a depth camera only if it is the only one
         a.source = str(good[0][0]); print(f"camera {a.source}: {good[0][1]}")
     try:
         cv2.namedWindow(WIN, cv2.WINDOW_NORMAL)
