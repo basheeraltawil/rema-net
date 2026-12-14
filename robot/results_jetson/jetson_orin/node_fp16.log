@@ -1,0 +1,16 @@
+[INFO] [1797240021.992358618] [rema_action]: model /home/basheer/basheer_ws/src/rema-net/robot/model_ucf101 (fp16, 101 classes) on cuda
+[INFO] [1797240027.189519624] [rema_action]: listening on /head_front_camera/rgb/image_raw; T=20 frames over 3.0s, 7.5 Hz
+[INFO] [1797240037.193974483] [rema_action]: cam 30.07 fps | pred 7.48 Hz | model 34.55 ms (p90 34.67) | pre 0.88 ms/frame | frame->label 50.4 ms | GPU 64.6 MB
+[INFO] [1797240047.192890499] [rema_action]: cam 30.05 fps | pred 7.49 Hz | model 34.57 ms (p90 34.68) | pre 0.9 ms/frame | frame->label 58.5 ms | GPU 71.9 MB
+[INFO] [1797240057.192308013] [rema_action]: cam 30.05 fps | pred 7.49 Hz | model 34.55 ms (p90 34.66) | pre 0.87 ms/frame | frame->label 52.2 ms | GPU 71.9 MB
+[INFO] [1797240067.193529995] [rema_action]: cam 30.05 fps | pred 7.5 Hz | model 34.54 ms (p90 34.67) | pre 0.87 ms/frame | frame->label 56.3 ms | GPU 80.0 MB
+[INFO] [1797240077.192371317] [rema_action]: cam 30.05 fps | pred 7.5 Hz | model 34.53 ms (p90 34.65) | pre 0.85 ms/frame | frame->label 53.5 ms | GPU 80.0 MB
+[INFO] [1797240087.193953602] [rema_action]: cam 30.05 fps | pred 7.5 Hz | model 34.53 ms (p90 34.65) | pre 0.77 ms/frame | frame->label 55.5 ms | GPU 80.0 MB
+[INFO] [1797240097.192534336] [rema_action]: cam 30.05 fps | pred 7.5 Hz | model 34.53 ms (p90 34.66) | pre 0.76 ms/frame | frame->label 54.1 ms | GPU 80.0 MB
+[INFO] [1797240107.194993710] [rema_action]: cam 30.04 fps | pred 7.5 Hz | model 34.53 ms (p90 34.66) | pre 0.76 ms/frame | frame->label 54.9 ms | GPU 80.0 MB
+[INFO] [1797240117.192492095] [rema_action]: cam 30.05 fps | pred 7.5 Hz | model 34.53 ms (p90 34.67) | pre 0.76 ms/frame | frame->label 54.3 ms | GPU 80.0 MB
+[INFO] [1797240127.192720186] [rema_action]: cam 30.05 fps | pred 7.5 Hz | model 34.53 ms (p90 34.67) | pre 0.75 ms/frame | frame->label 54.5 ms | GPU 80.0 MB
+[INFO] [1797240137.192418776] [rema_action]: cam 30.05 fps | pred 7.5 Hz | model 34.53 ms (p90 34.68) | pre 0.75 ms/frame | frame->label 54.4 ms | GPU 80.0 MB
+[WARN] [1797240139.092666641] [rmw_zenoh_cpp]: unable to publish message since the zenoh session is closed
+[INFO] [1797240139.191701206] [rema_action]: stats written to /home/basheer/basheer_ws/src/rema-net/robot/results_jetson/jetson_orin/live_fp16.json
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389

@@ -1,0 +1,6 @@
+[INFO] [1797240145.748304815] [rema_action]: model /home/basheer/basheer_ws/src/rema-net/robot/model_ucf101 (fp32, 101 classes) on cuda
+[INFO] [1797240150.807319735] [rema_action]: listening on /head_front_camera/rgb/image_raw; T=20 frames over 3.0s, 7.5 Hz
+[INFO] [1797240160.814584022] [rema_action]: cam 30.06 fps | pred 7.44 Hz | model 37.54 ms (p90 37.96) | pre 0.88 ms/frame | frame->label 64.8 ms | GPU 115.0 MB
+[INFO] [1797240170.810041350] [rema_action]: cam 30.04 fps | pred 7.47 Hz | model 37.33 ms (p90 37.71) | pre 0.87 ms/frame | frame->label 62.0 ms | GPU 123.1 MB
+[INFO] [1797240176.409291643] [rema_action]: stats written to /home/basheer/basheer_ws/src/rema-net/robot/results_jetson/jetson_orin/live_fp32.json
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389

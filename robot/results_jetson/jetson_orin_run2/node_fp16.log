@@ -1,0 +1,9 @@
+[INFO] [1797240511.971184716] [rema_action]: model /home/basheer/basheer_ws/src/rema-net/robot/model_ucf101 (fp16, 101 classes) on cuda
+[INFO] [1797240517.151770126] [rema_action]: listening on /head_front_camera/rgb/image_raw; T=20 frames over 3.0s, 7.5 Hz
+[INFO] [1797240527.156311847] [rema_action]: cam 30.05 fps | pred 7.48 Hz | model 34.55 ms (p90 34.91) | pre 0.87 ms/frame | frame->label 67.6 ms | GPU 71.9 MB
+[INFO] [1797240537.154569847] [rema_action]: cam 30.06 fps | pred 7.49 Hz | model 34.52 ms (p90 34.72) | pre 0.88 ms/frame | frame->label 53.1 ms | GPU 71.9 MB
+[INFO] [1797240547.154456580] [rema_action]: cam 30.05 fps | pred 7.49 Hz | model 34.53 ms (p90 34.71) | pre 0.89 ms/frame | frame->label 58.3 ms | GPU 71.9 MB
+[INFO] [1797240557.154402476] [rema_action]: cam 30.06 fps | pred 7.5 Hz | model 34.53 ms (p90 34.69) | pre 0.89 ms/frame | frame->label 53.7 ms | GPU 71.9 MB
+[INFO] [1797240567.154550689] [rema_action]: cam 30.05 fps | pred 7.5 Hz | model 34.53 ms (p90 34.7) | pre 0.89 ms/frame | frame->label 56.8 ms | GPU 71.9 MB
+[INFO] [1797240577.154713266] [rema_action]: cam 30.05 fps | pred 7.5 Hz | model 34.53 ms (p90 34.69) | pre 0.89 ms/frame | frame->label 53.8 ms | GPU 71.9 MB
+[INFO] [1797240587.154762249] [rema_action]: cam 30.05 fps | pred 7.5 Hz | model 34.53 ms (p90 34.71) | pre 0.89 ms/frame | frame->label 56.2 ms | GPU 71.9 MB

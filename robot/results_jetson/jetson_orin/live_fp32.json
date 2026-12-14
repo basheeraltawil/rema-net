@@ -1,0 +1,19 @@
+{
+ "device": "Orin",
+ "precision": "fp32",
+ "T": 20,
+ "window_sec": 3.0,
+ "predict_hz_target": 7.5,
+ "smooth": 3,
+ "elapsed_s": 25.6,
+ "frames": 767,
+ "predictions": 171,
+ "camera_fps": 30.05,
+ "prediction_rate_hz": 7.48,
+ "model_latency_ms_median": 37.3,
+ "model_latency_ms_p90": 37.68,
+ "preprocess_ms_per_frame_median": 0.87,
+ "newest_frame_to_label_ms_median": 56.4,
+ "peak_gpu_mem_mb": 123.1,
+ "torch": "2.5.0a0+872d972e41.nv24.08"
+}

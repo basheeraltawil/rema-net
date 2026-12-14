@@ -1,0 +1,25 @@
+{
+ "device": "Orin",
+ "host": "tiago-jetson",
+ "torch": "2.5.0a0+872d972e41.nv24.08",
+ "model_dir": "model_ucf101",
+ "source_run": "runs/ucf101/student_s1",
+ "T": 20,
+ "date": "2026-12-14 10:19",
+ "fp32": {
+  "median_ms": 36.452,
+  "p90_ms": 36.565,
+  "mean_ms": 36.463,
+  "peak_gpu_mem_mb": 98.9,
+  "iters": 200
+ },
+ "fp16": {
+  "median_ms": 33.958,
+  "p90_ms": 34.033,
+  "mean_ms": 33.964,
+  "peak_gpu_mem_mb": 55.7,
+  "iters": 200
+ },
+ "preprocess_ms_per_frame_median": 2.587,
+ "camera_frame": "640x480"
+}

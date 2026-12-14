@@ -1,0 +1,4 @@
+fp32 {'median_ms': 36.452, 'p90_ms': 36.565, 'mean_ms': 36.463, 'peak_gpu_mem_mb': 98.9, 'iters': 200}
+fp16 {'median_ms': 33.958, 'p90_ms': 34.033, 'mean_ms': 33.964, 'peak_gpu_mem_mb': 55.7, 'iters': 200}
+preprocess per frame (ms): 2.587
+wrote /home/basheer/basheer_ws/src/rema-net/robot/results_jetson/jetson_orin/bench.json
